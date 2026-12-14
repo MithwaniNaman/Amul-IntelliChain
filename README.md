@@ -67,9 +67,9 @@ for exact results and limitations.
   sensor feed.
 - **Product Analytics (`/analytics`):** same-unit milk demand trends and
   persisted synthetic inventory summaries; no sales or revenue metrics.
-- **OSCM Case Study (`/oscm`):** classroom presentation on capacity planning,
-  demand forecasting and inventory management using clearly separated 2020
-  historical context and illustrative teaching simulations.
+- **OSCM Simulator (`/oscm`):** a single-page classroom tool for capacity
+  planning, demand forecasting and inventory management, with historical 2020
+  context separated from illustrative simulations.
 - **Cross-module search:** keyboard-accessible command palette for products,
   locations, batches, inventory, shipments, and workspaces.
 - **Batch Traceability (`/traceability`):** browse six synthetic batches,

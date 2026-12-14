@@ -39,7 +39,7 @@ manufacturing capacity. Total available capacity is 1,000 hours. Original
 allocation is milk 500, butter 300, ice cream 200 hours. Required workloads are
 milk 500, butter 450, ice cream 30 hours. Milk and butter workloads are teaching
 assumptions; the historical 15% procurement change is not a material-balance
-constraint. Transfer 0–170 compatible hours from ice cream activities to
+constraint. Transfer 0–150 compatible hours from ice cream activities to
 butter. This assumes transferable labour, packaging or similar resources; actual
 dedicated manufacturing equipment may not be interchangeable.
 

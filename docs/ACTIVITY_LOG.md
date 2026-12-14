@@ -14,6 +14,24 @@
 
 ## Development entries
 
+### OSCM single-page simulator revision
+
+- **Date:** 2026-12-14 IST.
+- **Objective:** Simplify the OSCM classroom demonstration into one interactive
+  analytical page.
+- **Files modified:** OSCM workspace, pure scenario calculations and tests,
+  sidebar/topbar labels, OSCM browser tests, README, changelog, project context
+  and OSCM case-study documentation.
+- **Implementation:** Removed slide navigation and sequencing; consolidated
+  historical context, three charts, two sliders, forecast update, focus mode,
+  and dynamic comparison table on one page. Added Apply Revised Strategy and
+  Reset Simulation actions.
+- **Validation:** Typecheck and lint passed; all 29 unit tests passed; the
+  Turbopack production build passed and prerendered `/oscm`; 2 OSCM browser tests
+  passed with 1280×720, 1920×1080 and 390px viewports. Checks covered dynamic
+  results, sliders, forecast update, apply/reset, focus mode, no page-level
+  horizontal overflow, and loaded project fonts/background styles.
+
 ### OSCM classroom case study
 
 - **Date:** 2026-12-14 IST.

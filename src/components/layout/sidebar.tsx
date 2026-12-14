@@ -34,7 +34,7 @@ const navigationItems: {
   { href: "/monitoring", label: "Supply Chain Monitoring", icon: Activity },
   { href: "/insights", label: "Intelligence", icon: BrainCircuit },
   { href: "/analytics", label: "Product Analytics", icon: PackageSearch },
-  { href: "/oscm", label: "OSCM Case Study", icon: GraduationCap },
+  { href: "/oscm", label: "OSCM Simulator", icon: GraduationCap },
 ];
 
 export function BrandMark() {

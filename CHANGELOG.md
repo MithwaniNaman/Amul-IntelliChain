@@ -13,6 +13,17 @@ Significant product changes are recorded here in reverse chronological order.
 - Updated project documentation with the historical/illustrative distinction,
   assumptions and formulas. No external service or dependency was added.
 
+## OSCM single-page simulator
+
+- Replaced the slide sequence with one scrollable classroom tool containing
+  three interactive concept sections and a live original-versus-selected
+  comparison.
+- Renamed the workspace to **OSCM Simulator**, simplified the controls to two
+  sliders and a forecast update button, and retained an optional focus mode.
+- Capacity transfers now stop at 150 compatible hours; inventory replenishment
+  is adjustable from 0 to 100 units/day. Apply Revised Strategy and Reset
+  Simulation update all values together.
+
 ## Phases 5–6 — Product definition and portfolio readiness
 
 - Added product strategy, metrics, experiment plan, decision log, and case

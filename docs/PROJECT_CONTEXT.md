@@ -66,17 +66,28 @@ unavailable, not zero or an actual loss.
 
 ## 2. Development history
 
-### OSCM classroom case study
+### Initial OSCM classroom case study
 
 - Added `/oscm` as an independent educational module with historical reporting
   about the April 2020 lockdown and three separate illustrative OSCM scenarios.
-- The module has five presentation sections, keyboard/button navigation,
-  full-viewport presentation mode, reset behavior, and a fixed default scenario
-  comparison. OSCM data and pure calculations live under `src/lib/oscm/`, apart
-  from operational fixtures.
+- The initial version had five presentation sections, keyboard/button
+  navigation, full-viewport presentation mode, reset behavior, and a fixed
+  default scenario comparison. OSCM data and pure calculations live under
+  `src/lib/oscm/`, apart from operational fixtures.
 - Historical reporting is attributed to three linked articles. No claim is made
   that Amul used IntelliChain or achieved the simulated outcomes. The details,
   formulas and assumptions are in [oscm-case-study.md](./oscm-case-study.md).
+
+### OSCM single-page simulator update
+
+- Replaced the prior section-by-section presentation flow with one scrollable
+  page: a historical context header, three interactive analytical sections and
+  a dynamic strategy comparison.
+- The selected strategy is shared across the capacity slider, forecast update,
+  inventory slider, charts and results. Focus mode hides the app navigation;
+  Apply Revised Strategy and Reset Simulation update the demonstration as a set.
+- Capacity transfer is bounded at 150 hours and daily replenishment at 100
+  units. Historical source links remain visible at the bottom of the module.
 
 ### Phase 1 — Environment and initial scaffold
 
