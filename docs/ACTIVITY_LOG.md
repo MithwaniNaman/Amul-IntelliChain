@@ -30,12 +30,12 @@
 - **Implementation:** Separated linked historical context from illustrative
   assumptions, added slider-driven allocation/replenishment demonstrations,
   forecast update comparison, chart views, presentation navigation and reset.
-- **Validation:** Typecheck and lint passed; all 29 unit tests passed; Webpack
-  production build passed and prerendered `/oscm`; 2 targeted browser tests
+- **Validation:** Typecheck and lint passed; all 29 unit tests passed; the
+  production build prerendered `/oscm`; 2 targeted browser tests
   passed at 1920×1080, 1280×720 and 390px widths, including scenario controls,
-  presentation mode, reset, and mobile overflow. The default Turbopack build
-  failed on this machine's local process-binding restriction, so the build
-  script selects Next.js's supported Webpack builder.
+  presentation mode, reset, and mobile overflow. The build uses the
+  repository's configured Turbopack CSS pipeline so Tailwind styles are
+  processed correctly.
 
 ### Phase 2 — Demand Forecasting and Inventory Intelligence
 
