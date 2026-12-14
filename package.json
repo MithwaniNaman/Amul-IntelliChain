@@ -4,11 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test src/data/demand.test.ts src/lib/forecasting/engine.test.ts src/lib/inventory.test.ts src/lib/workspace-store.test.ts src/lib/traceability/engine.test.ts src/lib/traceability/store.test.ts src/lib/intelligence/intelligence.test.ts",
+    "test": "tsx --test src/data/demand.test.ts src/lib/forecasting/engine.test.ts src/lib/inventory.test.ts src/lib/workspace-store.test.ts src/lib/traceability/engine.test.ts src/lib/traceability/store.test.ts src/lib/intelligence/intelligence.test.ts src/lib/oscm/calculations.test.ts",
     "test:e2e": "playwright test",
     "format": "prettier --write .",
     "format:check": "prettier --check ."

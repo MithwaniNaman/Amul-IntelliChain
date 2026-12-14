@@ -14,6 +14,29 @@
 
 ## Development entries
 
+### OSCM classroom case study
+
+- **Date:** 2026-12-14 IST.
+- **Objective:** Add a concise, projector-friendly MBA teaching module for
+  capacity planning, demand forecasting and inventory management.
+- **Files created:** `src/app/oscm/page.tsx`,
+  `src/components/oscm/oscm-workspace.tsx`, `src/lib/oscm/calculations.ts`,
+  `src/lib/oscm/calculations.test.ts`, `e2e/oscm.spec.ts`, and
+  `docs/oscm-case-study.md`.
+- **Files modified:** shared sidebar and topbar navigation, shared app shell
+  presentation handling, package test script, README, changelog, and this
+  project context/activity record.
+- **Dependencies:** None added or removed.
+- **Implementation:** Separated linked historical context from illustrative
+  assumptions, added slider-driven allocation/replenishment demonstrations,
+  forecast update comparison, chart views, presentation navigation and reset.
+- **Validation:** Typecheck and lint passed; all 29 unit tests passed; Webpack
+  production build passed and prerendered `/oscm`; 2 targeted browser tests
+  passed at 1920×1080, 1280×720 and 390px widths, including scenario controls,
+  presentation mode, reset, and mobile overflow. The default Turbopack build
+  failed on this machine's local process-binding restriction, so the build
+  script selects Next.js's supported Webpack builder.
+
 ### Phase 2 — Demand Forecasting and Inventory Intelligence
 
 - **Date and time:** 2026-11-12 19:34 IST.

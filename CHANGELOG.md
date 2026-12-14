@@ -2,6 +2,17 @@
 
 Significant product changes are recorded here in reverse chronological order.
 
+## OSCM classroom case study
+
+- Added `/oscm` with a five-section presentation experience, keyboard and button
+  navigation, presentation mode, reset controls, historical source links, and
+  responsive capacity, forecast and inventory demonstrations.
+- Kept the OSCM scenarios in dedicated pure calculation functions and added
+  deterministic checks for scenario outcomes, limits, conservation and demand;
+  added browser checks for presentation controls and responsive layouts.
+- Updated project documentation with the historical/illustrative distinction,
+  assumptions and formulas. No external service or dependency was added.
+
 ## Phases 5–6 — Product definition and portfolio readiness
 
 - Added product strategy, metrics, experiment plan, decision log, and case

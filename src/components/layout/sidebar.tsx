@@ -12,6 +12,7 @@ import {
   LayoutDashboard,
   Milk,
   PackageSearch,
+  GraduationCap,
   type LucideIcon,
 } from "lucide-react";
 
@@ -33,6 +34,7 @@ const navigationItems: {
   { href: "/monitoring", label: "Supply Chain Monitoring", icon: Activity },
   { href: "/insights", label: "Intelligence", icon: BrainCircuit },
   { href: "/analytics", label: "Product Analytics", icon: PackageSearch },
+  { href: "/oscm", label: "OSCM Case Study", icon: GraduationCap },
 ];
 
 export function BrandMark() {

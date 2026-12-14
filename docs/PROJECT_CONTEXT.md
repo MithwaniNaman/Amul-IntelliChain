@@ -66,6 +66,18 @@ unavailable, not zero or an actual loss.
 
 ## 2. Development history
 
+### OSCM classroom case study
+
+- Added `/oscm` as an independent educational module with historical reporting
+  about the April 2020 lockdown and three separate illustrative OSCM scenarios.
+- The module has five presentation sections, keyboard/button navigation,
+  full-viewport presentation mode, reset behavior, and a fixed default scenario
+  comparison. OSCM data and pure calculations live under `src/lib/oscm/`, apart
+  from operational fixtures.
+- Historical reporting is attributed to three linked articles. No claim is made
+  that Amul used IntelliChain or achieved the simulated outcomes. The details,
+  formulas and assumptions are in [oscm-case-study.md](./oscm-case-study.md).
+
 ### Phase 1 — Environment and initial scaffold
 
 - The owner confirmed completion of initial environment setup and application

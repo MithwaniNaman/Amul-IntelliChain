@@ -33,6 +33,7 @@ const pageTitles: Record<string, string> = {
   "/monitoring": "Supply Chain Monitoring",
   "/insights": "Intelligence",
   "/analytics": "Product Analytics",
+  "/oscm": "OSCM Case Study",
   "/about": "About this project",
 };
 

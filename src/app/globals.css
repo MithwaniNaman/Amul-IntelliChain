@@ -4,6 +4,17 @@
 
 @custom-variant dark (&:is(.dark *));
 
+html.oscm-presentation #app-shell-sidebar,
+html.oscm-presentation #app-shell-topbar {
+  display: none;
+}
+
+html.oscm-presentation #app-shell-main {
+  max-width: none;
+  padding: 0;
+  background: white;
+}
+
 @theme inline {
   --color-brand-red: #b51f2b;
   --color-brand-blue: #2563eb;
